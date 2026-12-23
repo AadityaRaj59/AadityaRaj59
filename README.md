@@ -8,6 +8,26 @@ I see programming as more than the process of translating ideas into code. It is
 
 This profile represents my ongoing effort to strengthen those fundamentals, improve my problem-solving ability, and become a more capable and thoughtful engineer.
 
+## Hackathons
+
+| Repository | What it is |
+|---|---|
+| [SIGNALTRACE](https://github.com/AadityaRaj59/SIGNALTRACE) | Financial research agent that shows the evidence behind its findings (ATMOS 2026) |
+| [battle-arena_agent](https://github.com/AadityaRaj59/battle-arena_agent) | Autonomous Python agent for candidate discovery, evaluation, and Arena decision-making |
+| [label-lens](https://github.com/AadityaRaj59/label-lens) | Checks packaged-product labels against Legal Metrology requirements using OCR |
+| [ctf-round2](https://github.com/AadityaRaj59/ctf-round2) | CTF competition toolkit and challenge write-ups |
+
+[See all hackathon repositories](https://github.com/AadityaRaj59?tab=repositories&q=topic%3Ahackathon)
+
+## Projects
+
+| Repository | What it is |
+|---|---|
+| [ipl-auction-manager](https://github.com/AadityaRaj59/ipl-auction-manager) | Browser game: run an IPL franchise in an auction against 9 AI owners |
+| [Lionex](https://github.com/AadityaRaj59/Lionex) | AI social media project, in progress |
+
+[See all project repositories](https://github.com/AadityaRaj59?tab=repositories&q=topic%3Aproject)
+
 ## My Approach to Problem Solving
 
 Data Structures and Algorithms form an important part of my learning journey. Through regular practice, I am working toward developing a stronger understanding of how problems can be broken down, analyzed, and solved efficiently.
